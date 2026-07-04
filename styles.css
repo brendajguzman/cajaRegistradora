@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1f2933, #0b1720);
+  color: #f5f7fa;
+  padding: 20px;
+}
+
+.register {
+  background: #16212b;
+  border-radius: 14px;
+  padding: 30px 34px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+  border: 1px solid #263340;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 22px;
+  color: #4fd1c5;
+  letter-spacing: 1px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e2b36;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.label {
+  color: #9fb3c8;
+}
+
+#price-display {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #f5f7fa;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  font-size: 0.9rem;
+  color: #9fb3c8;
+}
+
+#cash {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2f3e4d;
+  background: #0f1a22;
+  color: #f5f7fa;
+  font-size: 1rem;
+}
+
+#cash:focus {
+  outline: none;
+  border-color: #4fd1c5;
+}
+
+#purchase-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4fd1c5;
+  color: #0b1720;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+#purchase-btn:hover {
+  background: #3ec1b5;
+}
+
+#purchase-btn:active {
+  transform: scale(0.98);
+}
+
+.change-due {
+  margin-top: 18px;
+  min-height: 24px;
+  text-align: center;
+  font-weight: bold;
+  color: #f6ad55;
+  word-wrap: break-word;
+}
+
+.drawer {
+  margin-top: 24px;
+  border-top: 1px solid #263340;
+  padding-top: 16px;
+}
+
+.drawer h2 {
+  font-size: 0.95rem;
+  color: #9fb3c8;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#cid-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 16px;
+  font-size: 0.9rem;
+}
+
+#cid-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px dashed #263340;
+}
